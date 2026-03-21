@@ -1,3 +1,5 @@
+[![MCP Server](https://glama.ai/mcp/servers/rog0x/mcp-docs-tools/badges/score.svg)](https://glama.ai/mcp/servers/rog0x/mcp-docs-tools)
+
 # mcp-docs-tools
 
 Documentation generation tools for AI agents, served via the Model Context Protocol (MCP).
